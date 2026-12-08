@@ -23,6 +23,6 @@ written assessment of the report. Fixes ship as a new patch release and are
 credited to the reporter unless you ask otherwise.
 ## Reporting and release gates (hermes-beads)
 
-When reporting, name which build you run — catalog `desktop/plugin.js` or full
-`full/plugin.js`. The newest `vX.Y.Z` tag is also the commit the Hermes plugin
+When reporting, name the plugin version from `plugin.yaml` and your Hermes
+version. The newest `vX.Y.Z` tag is also the commit the Hermes plugin
 catalog entry pins.

@@ -131,7 +131,7 @@ Build the graph and navigate by it instead of grepping: `uv tool install graphif
 (once) → `graphify update . --no-cluster` → `graphify query "<your question>"`,
 `graphify affected "<symbol>"`. For R8 the proof is `graphify affected
 "<changed symbol>" --depth 2` (after `graphify update . --no-cluster`, ~3 s, no
-API key) listing every caller. `graphify-out/` is gitignored; never commit it.
+API key) listing every caller. `graphify-out/` is local build output; never commit it.
 
 ## License
 
