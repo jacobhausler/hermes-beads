@@ -21,3 +21,8 @@ not patched retroactively; update to the latest release.
 You get an acknowledgement within 7 days. Within 30 days you get a fix or a
 written assessment of the report. Fixes ship as a new patch release and are
 credited to the reporter unless you ask otherwise.
+## Reporting and release gates (hermes-beads)
+
+When reporting, name which build you run — catalog `desktop/plugin.js` or full
+`full/plugin.js`. The newest `vX.Y.Z` tag is also the commit the Hermes plugin
+catalog entry pins.
